@@ -1,7 +1,7 @@
 <h1 align="center">Fatou Fall</h1>
 
 <p align="center">
-  <b>Développeuse web & mobile · Spécialisation intelligence artificielle</b><br />
+  <b>Développeuse web junior · Formée à l'IA et au cloud</b><br />
   Sénégal · Sonatel Academy, filière IA · Licence en développement web et mobile, Université Cheikh Hamidou Kane
 </p>
 

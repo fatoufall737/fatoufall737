@@ -6,8 +6,15 @@
 </p>
 
 <p align="center">
-  <a href="mailto:falltoufa109@gmail.com">Email</a> ·
-  <a href="https://github.com/fatoufall737?tab=repositories">Projets</a>
+  <a href="https://fatoufall737.github.io">
+    <img src="https://img.shields.io/badge/Voir%20mon%20portfolio-D9580A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Voir mon portfolio" height="42" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/fatou-fall-b60616310"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:falltoufa109@gmail.com"><img src="https://img.shields.io/badge/E--mail-1F2A3C?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://fatoufall737.github.io/CV_Fatou_Fall.pdf"><img src="https://img.shields.io/badge/Mon%20CV-1F2A3C?style=flat-square&logo=readdotcv&logoColor=white" alt="Mon CV" /></a>
 </p>
 
 <br />

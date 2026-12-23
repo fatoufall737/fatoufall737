@@ -75,6 +75,39 @@ On pose une question à voix haute, en français ou en wolof ; l'assistant retro
   </picture>
 </p>
 
+<br />
+
+### Mes statistiques GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <img src="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github/0-profile-details.svg" alt="Résumé de mon profil GitHub : contributions par mois" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github_dark/3-stats.svg" />
+    <img src="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github/3-stats.svg" alt="Mes statistiques : commits, demandes de fusion, étoiles" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <img src="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github/2-most-commit-language.svg" alt="Langages où je fais le plus de commits" width="49%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <img src="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github/1-repos-per-language.svg" alt="Langages de mes dépôts" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github_dark/4-productive-time.svg" />
+    <img src="https://raw.githubusercontent.com/fatoufall737/fatoufall737/main/profile-summary-card-output/github/4-productive-time.svg" alt="Heures où je code le plus" width="49%" />
+  </picture>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D9580A,100:1F2A3C&height=110&section=footer" alt="" width="100%" />
 </p>

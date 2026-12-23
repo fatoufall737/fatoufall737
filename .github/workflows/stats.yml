@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
       - name: Fabriquer les cartes de statistiques
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
